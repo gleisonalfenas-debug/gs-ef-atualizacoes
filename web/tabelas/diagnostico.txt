@@ -1,4 +1,4 @@
-2026-11-28
+2026-11-30
 calculadora: V0074 2026-11-26 | classificações: 170 | fundamentações: 170
 chaves: ['codigo', 'creditoOperacaoAntecedente', 'dataAtualizacao', 'descricao', 'descricaoTratamentoTributario', 'exigeGrupoDesoneracao', 'incompativelComSuspensao', 'indicaApropriacaoCreditoAdquirenteCbs', 'indicaApropriacaoCreditoAdquirenteIbs', 'indicaCreditoPresumidoAdquirente', 'indicaCreditoPresumidoFornecedor', 'nomenclatura', 'percentualReducaoCbs', 'percentualReducaoIbsMun', 'percentualReducaoIbsUf', 'possuiPercentualReducao', 'tipoAliquota', 'tiposDfeClassificacao']
 cClassTrib válidos na NF-e hoje: 104 | NCMs com sugestão: 1702 | códigos da base que saíram da tabela oficial: ['200044']
