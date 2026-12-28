@@ -1,9 +1,9 @@
 {
   "payload": {
     "product": "GLEISON-EMISSOR",
-    "version": "1.0.88",
-    "url": "https://github.com/gleisonalfenas-debug/gs-ef-atualizacoes/raw/main/web/NFEProWeb_1.0.88.zip",
-    "sha256": "ee5fa767f546ddd0f5a78338c29f30e24bc76c0870e67e25d9d0393707c88662"
+    "version": "1.0.89",
+    "url": "https://github.com/gleisonalfenas-debug/gs-ef-atualizacoes/raw/main/web/NFEProWeb_1.0.89.zip",
+    "sha256": "a378e0830c928fcc1cd2ae94922ea7c910aee124893857c8bbf525a7635a472d"
   },
-  "signature": "CgaJmnDRWKtEVHv_9uaeyV5aDMCDjFJjnPx0FOKE-Ur7RkfyJ3EhsNuj_D5JY7FFCpExTrJamnYqOKy3EuF9AA"
+  "signature": "BSR5sGNn1UEtIpYRv9b91eXuB75TJhyELul53CfqARhD3RFEi8ApslDbcRNpvAppzgAc2CyUee9ejZX9_3ocAw"
 }
